@@ -1,0 +1,12 @@
+{
+  "name": "bebek-ketar-ketir",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0",
+    "drizzle-orm": "^1.0.0-beta.22"
+  }
+}
